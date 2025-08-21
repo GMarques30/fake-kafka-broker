@@ -6,7 +6,7 @@ out/
 .mvn/
 .settings/
 .classpath
-.project
+.projectgi
 .idea/
 *.iml
 
