@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:h="http://xmlns.jcp.org/jsf/html"
+	xmlns:p="http://primefaces.org/ui"
+	xmlns:f="http://xmlns.jcp.org/jsf/core">
+
+	<h:head>
+		<title>Fake Kafka Processing</title>
+	</h:head>
+	
+	<h:body>
+		<h:form enctype="multipart/form-data">
+			<p:fileUpload value="#{fileUploadBean.file}" mode="simple" />
+			<p:commandButton value="Enviar" action="#{fileUploadBean.upload}"
+				update=":statusForm:status" />
+		</h:form>
+	
+		<h:form id="statusForm">
+			<h:panelGroup id="status">
+				<h:outputText
+					value="Mensagens processadas: #{fileUploadBean.processedCount}" />
+			</h:panelGroup>
+	
+			<p:poll interval="0.5" update="status" />
+		</h:form>
+	</h:body>
+</html>

@@ -1,0 +1,18 @@
+# Build / IDE
+target/
+build/
+out/
+.gradle/
+.mvn/
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
